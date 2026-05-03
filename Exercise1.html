@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+  </head>
+  <body>
+    <header>
+
+    </header>
+    <main>
+      <!-- Задача 0 -->
+      <!-- Відтворити задачі, які ми розглядали на уроці!!! -->
+
+      <script>
+        
+        // 1.
+        // let arr = [ [20, 30, 48], [31, 3, 50], [27, 18, 24] ]
+        // let sum = 0
+
+        // for (let rowIndex = 1; rowIndex <= 2; rowIndex++) {
+          
+        //   for (let colIndex = 1; colIndex <= 2; colIndex++) {
+            
+        //     sum += arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // alert(sum)
+
+        // =======================================================
+
+        // 2.
+        // let arr = [ [20, 30, 48], [31, 3, 50], [27, 18, 24] ]
+        // let sum = 0
+
+        // for (let rowIndex = 1; rowIndex <= 2; rowIndex++) {
+          
+        //   for (let colIndex = 1; colIndex <= 3; colIndex++) {
+            
+        //     sum += arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // alert(sum)
+
+        // =======================================================
+
+        // 3.
+
+        // function getRandomNumber(minValue, maxValue) {
+        //   return minValue + Math.floor(Math.random() * (maxValue - minValue + 1))
+        // }
+
+        // function generateRandomArray(arrayLength, minValue, maxValue ) {
+        //   const arr = []
+        //   for (let i = 0; i < arrayLength; i++) {
+        //     const randNum = getRandomNumber(minValue, maxValue)
+        //     arr.push(randNum)
+            
+        //   }
+        //   return arr
+        // }
+
+        // function generateRandomTable(rowsNumber, columnsNumber, minValue, maxValue) {
+        //   const table = []
+        //   for (let i = 0; i < rowsNumber; i++) {
+        //     const randomRow = generateRandomArray(columnsNumber, minValue, maxValue)
+        //     table.push(randomRow)
+            
+        //   }
+        //   return table
+        // }
+
+
+        // function getTotalSum(table) {
+        //   let sum = 0
+
+        //   for (let rowNumber = 0; rowNumber < table.length; rowNumber++) {
+            
+        //     for (let colNumber = 0; colNumber < table[rowNumber].length; colNumber++) {
+              
+        //       sum += table[rowNumber][colNumber]
+              
+        //     }
+            
+        //   }
+
+        //   return sum
+        // }
+
+        // let table = generateRandomTable(4, 3, 1, 30)
+        // console.log(table)
+
+        // let totalSum = getTotalSum(table)
+        // document.write(`Загальна сума = ${totalSum}`)
+        // =======================================================
+
+        // 4.
+        //Задача. Дано прибуток магазину за K тижнів. Знайти загальний прибуток
+
+        // let incomes = [
+        //     // 0  1  2  3  4  5  6
+        //     [1, 2, 5, 2, 1, 2, 9], // 0
+        //     [1, 2, 1, 2, 1, 2, 9], // 1
+        //     [1, 1, 5, 2, 1, 2, 9], // 2
+        //     [1, 6, 5, 2, 1, 2, 9], // 3
+        //     [1, 2, 23, 2, 1, 2, 9], // 4
+        //     [0, 1, 5, 2, 1, 2, 9], // 5
+        //     [1, 1, 54, 21, 1, 2, 9], // 6
+        //     [14, 11, 54, 21, 1, 2, 9], // 7
+        // ]
+
+        // 1)-------Загальний прибуток
+        // let sum = 0
+        // for (let weekInd = 0; weekInd < incomes.length; weekInd++) {
+        //     //як змінюються номери тижнів
+        //     for (let dayInd = 0; dayInd < 7; dayInd++) {
+        //         //як змінюються номери днів у тижні
+        //         sum += incomes[weekInd][dayInd] //що треба робити з кожним днем
+        //     }
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // 2)-------Сума за вихідні
+        // let sum = 0
+        // for (let weekInd = 0; weekInd < incomes.length; weekInd++) {
+        //     for (let dayInd = 5; dayInd < 7; dayInd++) {
+        //         sum += incomes[weekInd][dayInd] 
+        //     }
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // 3)-------Сума за робочі дні
+        // let sum = 0
+        // for (let weekInd = 0; weekInd < incomes.length; weekInd++) {
+        //     for (let dayInd = 5; dayInd < 7; dayInd++) {
+        //         sum += incomes[weekInd][dayInd] 
+        //     }
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // 4)-------Загальний прибуток за тиждень 3
+        // let sum = 0
+        // for (let weekInd = 0; weekInd < incomes.length; weekInd++) {
+        //     for (let dayInd = 0; dayInd < 7; dayInd++) {
+        //         sum += incomes[3][dayInd] 
+        //     }
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =======================================================
+
+        // 5.
+
+        // Задача. Дано кількість відвідувачів кафе протягом року (для кожного місяця за кожен заокруглений тиждень - 4).
+        // const profits = [
+        //     [1200, 1500, 1700, 1600], // Прибуток за перший місяць
+        //     [1400, 1600, 1800, 1700], // Прибуток за другий місяць
+        //     [1300, 1550, 1750, 1650], // Прибуток за третій місяць
+        //     [1100, 1450, 1600, 1550], // Прибуток за четвертий місяць
+        //     [1250, 1500, 1850, 1800], // Прибуток за п’ятий місяць
+        //     [1350, 1600, 1900, 1700], // Прибуток за шостий місяць
+        //     [1450, 1700, 2000, 1800], // Прибуток за сьомий місяць
+        //     [1500, 1750, 2100, 1900], // Прибуток за восьмий місяць
+        //     [1550, 1800, 2200, 2000], // Прибуток за дев’ятий місяць
+        //     [1600, 1850, 2300, 2100], // Прибуток за десятий місяць
+        //     [1650, 1900, 2400, 2200], // Прибуток за одинадцятий місяць
+        //     [1700, 2000, 2500, 2300], // Прибуток за дванадцятий місяць
+        // ]
+
+        // Визначити:
+        // 1) загальну кількість відвідувачів
+        // let sum = 0
+        // for (let monthInd = 0; monthInd < profits.length; monthInd++) {
+        //     for (let weekInd = 0; weekInd < 4; weekInd++) {
+        //         sum += profits[monthInd][weekInd]
+        //     }
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // 2) Кількість відвідувачів за літо
+        // let sum = 0
+        // for (let monthInd = 5; monthInd <= 7 ; monthInd++) {
+        //     for (let weekInd = 0; weekInd < 4; weekInd++) {
+        //         sum += profits[monthInd][weekInd]
+        //     }
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+      </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <!-- Задача 1 -->
+      <!-- Знайти суми елементів у вказаній області (зафарбована область охоплює відповідну половину рядків і стовпців) -->
+
+      <script>
+        // 1) Номери рядків від 0 до половини, стовпці від 0 до половини
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 0; rowIndex <= 1; rowIndex++) {
+          
+        //   for (let colIndex = 0; colIndex <= 1; colIndex++) {
+            
+        //     sum+= arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =================================================================
+
+        // 2) Номери рядків від 0 до половини, стовпці від половини до кінця
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 0; rowIndex <= 1; rowIndex++) {
+          
+        //   for (let colIndex = 2; colIndex <= 3; colIndex++) {
+            
+        //     sum+= arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =================================================================
+
+        // 3) Номери рядків (від половини до кінця, стовпці від 0 до половини
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 2; rowIndex <= 3; rowIndex++) {
+          
+        //   for (let colIndex = 0; colIndex <= 1; colIndex++) {
+            
+        //     sum+= arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =================================================================
+
+        // 4) Номери рядків від половини до кінця , стовпці від половини до кінця
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 2; rowIndex <= 3; rowIndex++) {
+          
+        //   for (let colIndex = 2; colIndex <= 3; colIndex++) {
+            
+        //     sum+= arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =================================================================
+
+        // 5) Суму парних рядків
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 0; rowIndex <= 3; rowIndex=rowIndex+2) {
+          
+        //   for (let colIndex = 0; colIndex <= 3; colIndex++) {
+            
+        //     sum+= arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =================================================================
+
+        // 6) Суму непарних стовпців
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 0; rowIndex <= 3; rowIndex++) {
+          
+        //   for (let colIndex = 1; colIndex <= 3; colIndex=colIndex+2) {
+            
+        //     sum+= arr[rowIndex] [colIndex];
+            
+        //   }
+          
+        // }
+
+        // document.write(`sum : ${sum}`)
+
+        // =================================================================
+
+        // 7) У парних рядках – непарні стовпці, у непарних – парні.
+        // let arr = [ [1, 3, 7, 5], [7, 2, 2, 0], [2, 9, 3, 2], [3, 4, 7, 1] ]
+        // let sum = 0
+
+        // for (let rowIndex = 0; rowIndex < arr.length; rowIndex++) {
+
+        //   if (rowIndex % 2 === 0) {
+        //     for (let colIndex = 1; colIndex < arr[rowIndex].length; colIndex += 2) {
+        //       sum += arr[rowIndex][colIndex]
+        //     }
+        //   } else {
+        //     for (let colIndex = 0; colIndex < arr[rowIndex].length; colIndex += 2) {
+        //       sum += arr[rowIndex][colIndex]
+        //     }
+        //   }
+
+        // }
+
+        // document.write(`sum: ${sum}`)
+
+        // =================================================================
+        
+
+
+        // [ 
+        //   [1, 3, 7, 5], 
+        //   [7, 2, 2, 0], 
+        //   [2, 9, 3, 2], 
+        //   [3, 4, 7, 1] ]
+
+
+      </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>

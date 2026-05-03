@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <!-- Задача 2 -->
+      <!-- Дано інформацію про прибуток К магазинів протягом тижня. Знайти : -->
+      <script>
+
+      // 1) загальний прибуток кожного масиву за тиждень;
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // let sumShop1 = 0
+      // let sumShop2 = 0
+      // let sumShop3 = 0
+
+      // for (let shopNumber = 0; shopNumber <= 1; shopNumber++) {
+        
+      //   for (let dayNumber = 0; dayNumber <= 6; dayNumber++) {
+          
+      //     sumShop1+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+      // for (let shopNumber = 1; shopNumber <= 2; shopNumber++) {
+        
+      //   for (let dayNumber = 0; dayNumber <= 6; dayNumber++) {
+          
+      //     sumShop2+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+      // for (let shopNumber = 2; shopNumber <= 3; shopNumber++) {
+        
+      //   for (let dayNumber = 0; dayNumber <= 6; dayNumber++) {
+          
+      //     sumShop3+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+
+      // document.write(`sumShop1 : ${sumShop1}грн. <br> sumShop2 : ${sumShop2}грн. <br> sumShop3 : ${sumShop3}грн. `)
+
+
+      // =================================================================
+
+      // 2) загальний прибуток усіх магазинів по дням (загальний прибуток усіх магазинів за понеділок, за вівторок, і т.д.);
+      
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // let mondaySum = 0
+      // let tuesdaySum = 0
+      // let wednesdaySum = 0
+      // let thursdaySum = 0
+      // let fridaySum = 0
+      // let saturdaySum = 0
+      // let sundaySum = 0
+
+      // for (let shopNumber = 0; shopNumber <= 2; shopNumber++) {
+        
+      //   for (let dayNumber = 0; dayNumber <= 0; dayNumber++) {
+          
+      //     mondaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+      //   for (let dayNumber = 1; dayNumber <= 1; dayNumber++) {
+          
+      //     tuesdaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+      //   for (let dayNumber = 2; dayNumber <= 2; dayNumber++) {
+          
+      //     wednesdaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+      //   for (let dayNumber = 3; dayNumber <= 3; dayNumber++) {
+          
+      //     thursdaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+      //   for (let dayNumber = 4; dayNumber <= 4; dayNumber++) {
+          
+      //     fridaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+      //   for (let dayNumber = 5; dayNumber <= 5; dayNumber++) {
+          
+      //     saturdaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+      //   for (let dayNumber = 6; dayNumber <= 6; dayNumber++) {
+          
+      //     sundaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+      
+      // document.write(`
+      // mondaySum : ${mondaySum}грн. <br> 
+      // tuesdaySum : ${tuesdaySum}грн. <br>
+      // wednesdaySum : ${wednesdaySum}грн. <br>
+      // thursdaySum : ${thursdaySum}грн. <br>
+      // fridaySum : ${fridaySum}грн. <br>
+      // saturdaySum : ${saturdaySum}грн. <br>
+      // sundaySum : ${sundaySum}грн. <br>
+      // `)
+
+
+      // =================================================================
+
+      // 3) загальний прибуток за робочі дні
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // let workingDaysSum = 0
+
+      // for (let shopNumber = 0; shopNumber <= 2; shopNumber++) {
+        
+      //   for (let dayNumber = 0; dayNumber <= 4; dayNumber++) {
+          
+      //     workingDaysSum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+
+      // document.write(`workingDaysSum : ${workingDaysSum}грн.`)
+
+      // =================================================================
+
+      // 4) загальний прибуток за вихідні дні
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // let weekendDaysSum = 0
+
+      // for (let shopNumber = 0; shopNumber <= 2; shopNumber++) {
+        
+      //   for (let dayNumber = 5; dayNumber <= 6; dayNumber++) {
+          
+      //     weekendDaysSum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+
+      // document.write(`weekendDaysSum : ${weekendDaysSum}грн.`)
+
+      // =================================================================
+
+      // 5) максимальний прибуток за середу
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // let tuesdaySum = 0
+
+      // for (let shopNumber = 0; shopNumber <= 2; shopNumber++) {
+        
+      //   for (let dayNumber = 2; dayNumber <= 2; dayNumber++) {
+          
+      //     tuesdaySum+= shopProfits[shopNumber][dayNumber]
+          
+      //   }
+        
+      // }
+
+      // document.write(`tuesdaySum : ${tuesdaySum}грн.`)
+
+      // =================================================================
+
+      // 6) сформувати загальний список (одновимірний масив) зі значенням, які що більші за 2000
+      // (Я трошки змінив умову, бо у мене всі прибутки більші ніж 200)
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // let newShopProfits = []
+
+      // for (let rowIndex = 0; rowIndex <= 2; rowIndex++) {
+        
+      //   for (let colIndex = 0; colIndex <=6 ; colIndex++) {
+      //     const value = shopProfits[rowIndex][colIndex];
+      //     if (value > 2000) {
+      //       newShopProfits.push(value)
+      //     }
+      //   }
+        
+      // }
+
+
+      // document.write(`newShopProfits : ${newShopProfits}`)
+
+      // =================================================================
+
+      // 8) відсортувати тижні (рядки) за спаданням максимального елементи у цьому тижні (рядку),
+      //  тобто при порівнянні рядків потрібно порівнювати максимальні елементи у кожному з цих рядків
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ]
+
+      // shopProfits.sort(
+      //   (a, b) => Math.max(...b) - Math.max(...a)
+      // )
+
+      // for (let row of shopProfits) {
+      //   document.write(row + "<br>");
+      // }
+
+      // =================================================================
+
+      // 9) упорядкувати тижні (рядки) за спаданням суми елементів у рядку 
+      // (тобто при порівнянні двох рядків треба знайти суму кожного з рядків і порівнювати ці суми,
+      //  на основі цих сум буде зрозуміло, який з елементів повинен іти раніше).
+
+      // let shopProfits = [
+      //   [1200, 1500, 1100, 1300, 1400, 1600, 1700], 
+      //   [1000, 1200, 900, 1100, 1150, 1300, 1250],  
+      //   [2000, 2100, 1900, 2200, 2300, 2400, 2500] 
+      // ];
+
+      // shopProfits.sort((a, b) => {
+      //   const sumA = a.reduce((sum, val) => sum + val, 0)
+      //   const sumB = b.reduce((sum, val) => sum + val, 0)
+
+      //   return sumB - sumA
+      // })
+
+      
+      // for (let row of shopProfits) {
+      //   document.write(row + "<br>")
+      // }
+
+      // =================================================================
+
+
+
+    </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
